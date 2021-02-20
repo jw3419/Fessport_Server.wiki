@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/44192757/107408956-f95a5500-6b4e-11eb-8568-119061429c05.png)
 
-### <a href="https://github.com/codestates/Fessport_Server/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 💥!</a>
+### <a href="https://github.com/jw3419/Fessport_Server/wiki/UI-Design" target="_blank">시간이 없으시다면 서비스 시연 링크 클릭 💥!</a>
 
 <br>
 
